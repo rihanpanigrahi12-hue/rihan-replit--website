@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE HAIR PROFESSIONAL'S SALON & ACADEMY | Raipur</title>
+  <meta name="description" content="THE HAIR PROFESSIONAL'S SALON & ACADEMY — Premium hair care, styling, coloring, and professional beauty training in Raipur, Chhattisgarh. Rated 4.9 by 46 clients." />
+  <meta property="og:title" content="THE HAIR PROFESSIONAL'S SALON & ACADEMY" />
+  <meta property="og:description" content="Premium Salon & Academy in Raipur, Chhattisgarh. Expert stylists, modern treatments, and professional training." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sage:   { 50:'#f0faf2', 100:'#d8f3de', 200:'#b0e8bc', 300:'#7dd596', 400:'#4abe6e', 500:'#1db954', 600:'#18a34a', 700:'#158040', 800:'#126535', 900:'#0d4d29' },
+            cream:  { 50:'#fefcf8', 100:'#fdf8ef', 200:'#faf0d8', 300:'#f4e0b0', 400:'#ecc87a', 500:'#e0aa45', 600:'#c48c25', 700:'#a06d18', 800:'#7a5012', 900:'#5c3a0d' },
+          },
+          fontFamily: {
+            serif:   ['Cormorant Garamond', 'Georgia', 'serif'],
+            sans:    ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Outfit', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #0d0d0d; color: #f0f0f0; overflow-x: hidden; }
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: #0d0d0d; }
+    ::-webkit-scrollbar-thumb { background: #1db954; border-radius: 3px; }
+
+    .glass { background: rgba(255,255,255,0.04); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.08); }
+    .glass-green { background: rgba(29,185,84,0.07); backdrop-filter: blur(20px); border: 1px solid rgba(29,185,84,0.18); }
+
+    #navbar { transition: all 0.4s ease; }
+    #navbar.scrolled { background: rgba(13,13,13,0.96) !important; backdrop-filter: blur(20px); box-shadow: 0 4px 30px rgba(29,185,84,0.08); }
+    .nav-link { position: relative; }
+    .nav-link::after { content:''; position:absolute; bottom:0; left:0; width:0; height:2px; background:#1db954; transition:width 0.3s ease; }
+    .nav-link:hover::after { width:100%; }
+
+    .section-badge { display:inline-flex; align-items:center; padding:6px 16px; border-radius:100px; background:rgba(29,185,84,0.12); border:1px solid rgba(29,185,84,0.25); font-size:0.7rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#1db954; }
+
+    .btn-primary { display:inline-flex; align-items:center; gap:8px; padding:14px 32px; border-radius:100px; background:linear-gradient(135deg,#1db954,#158040); color:#fff; font-weight:600; font-size:0.9rem; border:none; cursor:pointer; transition:all 0.3s ease; box-shadow:0 0 28px rgba(29,185,84,0.28); text-decoration:none; }
+    .btn-primary:hover { transform:translateY(-2px); box-shadow:0 8px 38px rgba(29,185,84,0.42); }
+    .btn-outline { display:inline-flex; align-items:center; gap:8px; padding:13px 30px; border-radius:100px; border:1.5px solid rgba(29,185,84,0.5); color:#1db954; font-weight:600; font-size:0.9rem; cursor:pointer; transition:all 0.3s ease; background:transparent; text-decoration:none; }
+    .btn-outline:hover { background:rgba(29,185,84,0.1); border-color:#1db954; transform:translateY(-2px); }
+
+    .service-card { position:relative; overflow:hidden; border-radius:20px; transition:transform 0.4s ease, box-shadow 0.4s ease; }
+    .service-card:hover { transform:translateY(-8px); box-shadow:0 20px 55px rgba(29,185,84,0.18); }
+    .price-tag { background:linear-gradient(135deg,rgba(29,185,84,0.14),rgba(29,185,84,0.04)); border:1px solid rgba(29,185,84,0.22); border-radius:100px; padding:4px 14px; font-size:0.78rem; font-weight:600; color:#1db954; }
+
+    @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+    .marquee-track { animation:marquee 22s linear infinite; display:flex; width:max-content; }
+    .marquee-track:hover { animation-play-state:paused; }
+
+    #mobile-menu { transform:translateY(-100%); transition:transform 0.4s ease; }
+    #mobile-menu.open { transform:translateY(0); }
+
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+    .floating-cta { position:fixed; bottom:28px; right:28px; z-index:1000; animation:float 5s ease-in-out infinite; }
+    .whatsapp-btn { background:#25d366; box-shadow:0 4px 20px rgba(37,211,102,0.35); transition:all 0.3s ease; }
+    .whatsapp-btn:hover { background:#128c3e; box-shadow:0 6px 28px rgba(37,211,102,0.48); transform:translateY(-2px) scale(1.05); }
+
+    .reveal { opacity:0; transform:translateY(26px); transition:opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .reveal-left { opacity:0; transform:translateX(-26px); transition:opacity 0.7s ease, transform 0.7s ease; }
+    .reveal-left.visible { opacity:1; transform:translateX(0); }
+
+    .divider { height:1px; background:linear-gradient(to right,transparent,rgba(29,185,84,0.28),transparent); }
+    .star { color:#e0aa45; }
+
+    .skill-bar { height:6px; border-radius:3px; background:rgba(255,255,255,0.07); overflow:hidden; }
+    .skill-fill { height:100%; border-radius:3px; background:linear-gradient(90deg,#1db954,#4abe6e); transition:width 1.4s ease; width:0; }
+
+    .faq-item { border-bottom:1px solid rgba(255,255,255,0.07); }
+    .faq-answer { max-height:0; overflow:hidden; transition:max-height 0.4s ease, padding 0.3s ease; }
+    .faq-answer.open { max-height:300px; padding-bottom:16px; }
+    .faq-icon { transition:transform 0.3s ease; display:inline-block; }
+    .faq-icon.open { transform:rotate(45deg); }
+
+    .stat-number { font-family:'Outfit',sans-serif; font-size:2.8rem; font-weight:800; background:linear-gradient(135deg,#1db954,#4abe6e); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+
+    .form-input { width:100%; padding:13px 17px; border-radius:12px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:#f0f0f0; font-size:0.9rem; transition:border-color 0.3s, box-shadow 0.3s; outline:none; font-family:'Inter',sans-serif; }
+    .form-input:focus { border-color:rgba(29,185,84,0.5); box-shadow:0 0 0 3px rgba(29,185,84,0.08); }
+    .form-input::placeholder { color:rgba(255,255,255,0.28); }
+    select.form-input option { background:#1a1a1a; }
+
+    .team-card { border-radius:20px; overflow:hidden; transition:transform 0.4s ease, box-shadow 0.4s ease; }
+    .team-card:hover { transform:translateY(-6px); box-shadow:0 18px 48px rgba(29,185,84,0.12); }
+
+    .testimonial-card { border-radius:20px; padding:26px; transition:transform 0.3s ease; }
+    .testimonial-card:hover { transform:translateY(-4px); }
+
+    .gallery-item { overflow:hidden; border-radius:16px; transition:transform 0.4s ease, box-shadow 0.3s ease; cursor:pointer; }
+    .gallery-item:hover { transform:scale(1.02); box-shadow:0 12px 40px rgba(29,185,84,0.18); }
+
+    .map-container { border-radius:20px; overflow:hidden; border:1px solid rgba(29,185,84,0.18); }
+
+    #toast { position:fixed; top:88px; right:24px; z-index:9999; border-radius:14px; padding:14px 20px; font-size:0.85rem; font-weight:500; transform:translateX(calc(100% + 28px)); transition:transform 0.4s cubic-bezier(0.175,0.885,0.32,1.275); max-width:300px; }
+    #toast.show { transform:translateX(0); }
+
+    @keyframes pulse-ring { 0%{transform:scale(1);opacity:0.4} 100%{transform:scale(1.5);opacity:0} }
+    .pulse-ring::before { content:''; position:absolute; inset:0; border-radius:50%; background:rgba(37,211,102,0.3); animation:pulse-ring 2s ease-out infinite; }
+  </style>
+</head>
+<body>
+
+<!-- ======================================================
+     NAVBAR
+====================================================== -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50" style="background:rgba(13,13,13,0.2);">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-xl flex items-center justify-center text-xl" style="background:linear-gradient(135deg,#1db954,#0d4d29);">&#9988;</div>
+      <div>
+        <div class="font-display font-bold text-sm tracking-wider text-white leading-tight">THE HAIR</div>
+        <div class="font-display font-light text-xs tracking-widest" style="color:#1db954;">PROFESSIONAL'S</div>
+      </div>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#services"     class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors pb-1">Services</a>
+      <a href="#academy"      class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors pb-1">Academy</a>
+      <a href="#gallery"      class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors pb-1">Gallery</a>
+      <a href="#team"         class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors pb-1">Team</a>
+      <a href="#testimonials" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors pb-1">Reviews</a>
+      <a href="#contact"      class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors pb-1">Contact</a>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <a href="#booking" class="hidden md:inline-flex btn-primary py-3 px-7 text-sm">Book Now</a>
+      <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Menu">
+        <span class="menu-bar block w-6 h-0.5 bg-white transition-all duration-300"></span>
+        <span class="menu-bar block w-6 h-0.5 bg-white transition-all duration-300"></span>
+        <span class="menu-bar block w-4 h-0.5 bg-white transition-all duration-300"></span>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="md:hidden absolute top-full left-0 right-0 py-6 px-6 flex flex-col gap-5" style="background:rgba(10,10,10,0.98);border-top:1px solid rgba(29,185,84,0.15);">
+    <a href="#services"     class="text-gray-300 hover:text-white font-medium" onclick="closeMobileMenu()">Services</a>
+    <a href="#academy"      class="text-gray-300 hover:text-white font-medium" onclick="closeMobileMenu()">Academy</a>
+    <a href="#gallery"      class="text-gray-300 hover:text-white font-medium" onclick="closeMobileMenu()">Gallery</a>
+    <a href="#team"         class="text-gray-300 hover:text-white font-medium" onclick="closeMobileMenu()">Team</a>
+    <a href="#testimonials" class="text-gray-300 hover:text-white font-medium" onclick="closeMobileMenu()">Reviews</a>
+    <a href="#contact"      class="text-gray-300 hover:text-white font-medium" onclick="closeMobileMenu()">Contact</a>
+    <a href="#booking" class="btn-primary text-center justify-center" onclick="closeMobileMenu()">Book Appointment</a>
+  </div>
+</nav>
+
+<!-- ======================================================
+     HERO
+====================================================== -->
+<section id="home" class="relative min-h-screen flex items-center overflow-hidden" style="background:linear-gradient(135deg,#060f08 0%,#0d1f12 45%,#0d0d0d 75%,#080f09 100%);">
+  <!-- Background grid -->
+  <div class="absolute inset-0 opacity-5" style="background-image:linear-gradient(rgba(29,185,84,0.4) 1px,transparent 1px),linear-gradient(90deg,rgba(29,185,84,0.4) 1px,transparent 1px);background-size:64px 64px;"></div>
+  <!-- Glows -->
+  <div class="absolute rounded-full opacity-25" style="width:500px;height:500px;background:radial-gradient(circle,#1db954,transparent);top:-15%;left:-8%;filter:blur(80px);pointer-events:none;"></div>
+  <div class="absolute rounded-full opacity-10" style="width:350px;height:350px;background:radial-gradient(circle,#4abe6e,transparent);bottom:0%;right:0%;filter:blur(80px);pointer-events:none;"></div>
+
+  <div class="max-w-7xl mx-auto px-6 pt-32 pb-20 grid lg:grid-cols-2 gap-12 items-center w-full">
+    <!-- Left -->
+    <div class="space-y-8">
+      <div class="flex flex-wrap items-center gap-3">
+        <div class="section-badge">&#10022; Premium Salon &amp; Academy</div>
+        <div class="flex items-center gap-2 glass px-4 py-2 rounded-full">
+          <span class="star text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="text-white font-bold text-sm">4.9</span>
+          <span class="text-gray-400 text-xs">(46)</span>
+        </div>
+      </div>
+
+      <div>
+        <h1 class="font-serif font-light leading-tight" style="font-size:clamp(2.3rem,5vw,4.2rem);color:#f8f8f8;">
+          Elevate Your<br/>
+          <span style="background:linear-gradient(135deg,#1db954,#4abe6e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:600;">Style.</span>
+          <span class="font-light"> Master Your</span><br/>
+          <span style="background:linear-gradient(135deg,#e0aa45,#f4c842);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:600;">Craft.</span>
+        </h1>
+        <p class="mt-6 text-gray-400 text-base leading-relaxed max-w-lg">
+          Raipur's most sought-after salon &amp; professional beauty academy. From luxurious hair treatments to industry-leading training programs &mdash; where passion meets precision.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="#booking" class="btn-primary">&#128197; Book Appointment</a>
+        <a href="#academy" class="btn-outline">&#127891; Explore Academy</a>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-6 pt-1">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-sm" style="background:rgba(29,185,84,0.14);border:1px solid rgba(29,185,84,0.28);">&#10003;</div>
+          <span class="text-gray-400 text-sm">Certified Stylists</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-sm" style="background:rgba(29,185,84,0.14);border:1px solid rgba(29,185,84,0.28);">&#10003;</div>
+          <span class="text-gray-400 text-sm">Premium Products</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-sm" style="background:rgba(29,185,84,0.14);border:1px solid rgba(29,185,84,0.28);">&#10003;</div>
+          <span class="text-gray-400 text-sm">Academy Trained</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right image -->
+    <div class="relative hidden lg:block">
+      <div class="rounded-3xl overflow-hidden shadow-2xl" style="border:1px solid rgba(29,185,84,0.18);">
+        <img src="public/salon_hero.png" alt="Luxury Hair Salon Interior" class="w-full object-cover" style="height:520px;object-position:center;" />
+        <div class="absolute bottom-6 left-6 right-6">
+          <div class="glass rounded-2xl p-4 flex items-center gap-4">
+            <div class="w-11 h-11 rounded-xl flex items-center justify-center text-xl" style="background:linear-gradient(135deg,#1db954,#0d4d29);">&#9988;</div>
+            <div>
+              <div class="text-white font-semibold text-sm">THE HAIR PROFESSIONAL'S</div>
+              <div class="text-gray-400 text-xs mt-0.5">Salon &amp; Academy &middot; Raipur, CG</div>
+            </div>
+            <div class="ml-auto text-right">
+              <div class="text-yellow-400 font-bold">4.9&#9733;</div>
+              <div class="text-gray-400 text-xs">46 reviews</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     MARQUEE
+====================================================== -->
+<div class="py-5 overflow-hidden" style="border-top:1px solid rgba(29,185,84,0.12);border-bottom:1px solid rgba(29,185,84,0.12);background:rgba(29,185,84,0.025);">
+  <div class="marquee-track">
+    <div class="flex gap-12 px-6 items-center whitespace-nowrap" style="color:rgba(255,255,255,0.38);font-size:0.75rem;letter-spacing:0.14em;font-weight:500;">
+      <span>&#10022; HAIR CUTTING</span><span>&#10022; COLORING &amp; BALAYAGE</span><span>&#10022; KERATIN TREATMENT</span><span>&#10022; BRIDAL STYLING</span><span>&#10022; HAIR SPA</span><span>&#10022; BEARD STYLING</span><span>&#10022; PROFESSIONAL ACADEMY</span><span>&#10022; NAIL ART</span><span>&#10022; SKIN CARE</span><span>&#10022; HAIR EXTENSIONS</span>
+      <span>&#10022; HAIR CUTTING</span><span>&#10022; COLORING &amp; BALAYAGE</span><span>&#10022; KERATIN TREATMENT</span><span>&#10022; BRIDAL STYLING</span><span>&#10022; HAIR SPA</span><span>&#10022; BEARD STYLING</span><span>&#10022; PROFESSIONAL ACADEMY</span><span>&#10022; NAIL ART</span><span>&#10022; SKIN CARE</span><span>&#10022; HAIR EXTENSIONS</span>
+    </div>
+  </div>
+</div>
+
+<!-- ======================================================
+     STATS
+====================================================== -->
+<section class="py-20" style="background:#0d0d0d;">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+      <div class="glass rounded-2xl p-8 text-center reveal">
+        <div class="stat-number" id="stat1" data-target="5000">0</div>
+        <div class="text-gray-400 text-sm mt-2">Happy Clients</div>
+        <div class="w-10 h-px mx-auto mt-3" style="background:linear-gradient(90deg,transparent,#1db954,transparent);"></div>
+      </div>
+      <div class="glass rounded-2xl p-8 text-center reveal" style="transition-delay:0.08s;">
+        <div class="stat-number" id="stat2" data-target="8">0</div>
+        <div class="text-gray-400 text-sm mt-2">Years Experience</div>
+        <div class="w-10 h-px mx-auto mt-3" style="background:linear-gradient(90deg,transparent,#1db954,transparent);"></div>
+      </div>
+      <div class="glass rounded-2xl p-8 text-center reveal" style="transition-delay:0.16s;">
+        <div class="stat-number" id="stat3" data-target="30">0</div>
+        <div class="text-gray-400 text-sm mt-2">Services Offered</div>
+        <div class="w-10 h-px mx-auto mt-3" style="background:linear-gradient(90deg,transparent,#1db954,transparent);"></div>
+      </div>
+      <div class="glass rounded-2xl p-8 text-center reveal" style="transition-delay:0.24s;">
+        <div class="stat-number" id="stat4" data-target="200">0</div>
+        <div class="text-gray-400 text-sm mt-2">Academy Graduates</div>
+        <div class="w-10 h-px mx-auto mt-3" style="background:linear-gradient(90deg,transparent,#1db954,transparent);"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider max-w-7xl mx-auto px-6"></div>
+
+<!-- ======================================================
+     SERVICES
+====================================================== -->
+<section id="services" class="py-24 relative" style="background:#0d0d0d;">
+  <div class="absolute top-0 right-0 pointer-events-none" style="width:400px;height:400px;background:radial-gradient(circle,rgba(29,185,84,0.06),transparent);filter:blur(60px);"></div>
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <div class="section-badge mb-4">Our Services</div>
+      <h2 class="font-serif font-light mt-4 text-white" style="font-size:clamp(2rem,4vw,3.2rem);">
+        Premium Hair &amp; Beauty
+        <span style="background:linear-gradient(135deg,#1db954,#4abe6e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"> Services</span>
+      </h2>
+      <p class="text-gray-400 mt-4 max-w-xl mx-auto leading-relaxed">Expert care using the finest products, delivered by certified professionals who understand your unique style.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="service-card glass reveal" style="min-height:270px;">
+        <div class="absolute inset-0 opacity-15 rounded-2xl" style="background:linear-gradient(135deg,#0d4d29,transparent);"></div>
+        <div class="relative z-10 p-8 flex flex-col justify-between h-full" style="min-height:270px;">
+          <div>
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(29,185,84,0.12);border:1px solid rgba(29,185,84,0.22);">&#9988;&#65039;</div>
+            <h3 class="text-white font-display font-semibold text-lg">Hair Cutting &amp; Styling</h3>
+            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Precision cuts tailored to your face shape &mdash; classic to contemporary.</p>
+          </div>
+          <div class="flex items-center justify-between mt-5">
+            <span class="price-tag">From &#8377;299</span>
+            <a href="#booking" class="text-green-400 text-sm font-semibold hover:text-green-300 transition-colors">Book &#8594;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card glass reveal" style="min-height:270px;transition-delay:0.06s;">
+        <div class="absolute inset-0 opacity-15 rounded-2xl" style="background:linear-gradient(135deg,#4a1a5e,transparent);"></div>
+        <div class="relative z-10 p-8 flex flex-col justify-between h-full" style="min-height:270px;">
+          <div>
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(100,60,200,0.12);border:1px solid rgba(100,60,200,0.2);">&#127912;</div>
+            <h3 class="text-white font-display font-semibold text-lg">Coloring &amp; Balayage</h3>
+            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Vibrant colors, sun-kissed balayage, highlights &amp; ombre by color experts.</p>
+          </div>
+          <div class="flex items-center justify-between mt-5">
+            <span class="price-tag">From &#8377;799</span>
+            <a href="#booking" class="text-green-400 text-sm font-semibold hover:text-green-300 transition-colors">Book &#8594;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card glass reveal" style="min-height:270px;transition-delay:0.12s;">
+        <div class="absolute inset-0 opacity-15 rounded-2xl" style="background:linear-gradient(135deg,#1a3a5e,transparent);"></div>
+        <div class="relative z-10 p-8 flex flex-col justify-between h-full" style="min-height:270px;">
+          <div>
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(40,100,180,0.12);border:1px solid rgba(40,100,180,0.2);">&#128134;</div>
+            <h3 class="text-white font-display font-semibold text-lg">Keratin Treatment</h3>
+            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Brazilian smoothing &amp; keratin therapy for silky, frizz-free hair lasting months.</p>
+          </div>
+          <div class="flex items-center justify-between mt-5">
+            <span class="price-tag">From &#8377;1499</span>
+            <a href="#booking" class="text-green-400 text-sm font-semibold hover:text-green-300 transition-colors">Book &#8594;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card glass reveal" style="min-height:270px;transition-delay:0.18s;">
+        <div class="absolute inset-0 opacity-15 rounded-2xl" style="background:linear-gradient(135deg,#5e2a1a,transparent);"></div>
+        <div class="relative z-10 p-8 flex flex-col justify-between h-full" style="min-height:270px;">
+          <div>
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(200,80,40,0.12);border:1px solid rgba(200,80,40,0.2);">&#128112;</div>
+            <h3 class="text-white font-display font-semibold text-lg">Bridal Styling</h3>
+            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Stunning bridal looks &mdash; hair, makeup &amp; complete styling for your special day.</p>
+          </div>
+          <div class="flex items-center justify-between mt-5">
+            <span class="price-tag">From &#8377;3999</span>
+            <a href="#booking" class="text-green-400 text-sm font-semibold hover:text-green-300 transition-colors">Book &#8594;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card glass reveal" style="min-height:270px;transition-delay:0.24s;">
+        <div class="absolute inset-0 opacity-15 rounded-2xl" style="background:linear-gradient(135deg,#1a4a3a,transparent);"></div>
+        <div class="relative z-10 p-8 flex flex-col justify-between h-full" style="min-height:270px;">
+          <div>
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(29,185,84,0.12);border:1px solid rgba(29,185,84,0.2);">&#127807;</div>
+            <h3 class="text-white font-display font-semibold text-lg">Hair Spa &amp; Treatment</h3>
+            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Deep conditioning, scalp therapy &amp; revitalizing spa treatments for all hair types.</p>
+          </div>
+          <div class="flex items-center justify-between mt-5">
+            <span class="price-tag">From &#8377;599</span>
+            <a href="#booking" class="text-green-400 text-sm font-semibold hover:text-green-300 transition-colors">Book &#8594;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card glass reveal" style="min-height:270px;transition-delay:0.30s;">
+        <div class="absolute inset-0 opacity-15 rounded-2xl" style="background:linear-gradient(135deg,#3a1a5e,transparent);"></div>
+        <div class="relative z-10 p-8 flex flex-col justify-between h-full" style="min-height:270px;">
+          <div>
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4" style="background:rgba(150,60,200,0.12);border:1px solid rgba(150,60,200,0.2);">&#128133;</div>
+            <h3 class="text-white font-display font-semibold text-lg">Nail Art &amp; Skin Care</h3>
+            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Artistic nail designs, facials, threading &amp; complete skin care rituals.</p>
+          </div>
+          <div class="flex items-center justify-between mt-5">
+            <span class="price-tag">From &#8377;199</span>
+            <a href="#booking" class="text-green-400 text-sm font-semibold hover:text-green-300 transition-colors">Book &#8594;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-12">
+      <a href="#booking" class="btn-outline">View Full Service Menu</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider max-w-7xl mx-auto px-6"></div>
+
+<!-- ======================================================
+     ABOUT
+====================================================== -->
+<section id="about" class="py-24" style="background:linear-gradient(to bottom,#0d0d0d,#0a1a0e,#0d0d0d);">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="relative reveal-left">
+        <div class="rounded-3xl overflow-hidden" style="border:1px solid rgba(29,185,84,0.18);">
+          <img src="public/salon_service.png" alt="Professional Salon Service" class="w-full object-cover" style="height:480px;object-position:center;" />
+        </div>
+        <div class="absolute -bottom-6 -right-6 glass-green rounded-2xl p-5 shadow-2xl">
+          <div class="text-3xl font-display font-bold text-white">4.9 <span class="star text-2xl">&#9733;</span></div>
+          <div class="text-gray-400 text-sm mt-1">Google Rating</div>
+          <div class="text-gray-500 text-xs">Based on 46 reviews</div>
+        </div>
+        <div class="absolute -top-4 -left-4 glass rounded-xl px-4 py-3">
+          <div class="text-white font-semibold text-sm">&#127942; Top Salon</div>
+          <div class="text-gray-400 text-xs">Raipur, CG</div>
+        </div>
+      </div>
+
+      <div class="space-y-8 reveal">
+        <div>
+          <div class="section-badge mb-4">Why Choose Us</div>
+          <h2 class="font-serif font-light mt-4 text-white" style="font-size:clamp(1.8rem,3.5vw,3rem);">
+            Where Excellence<br/>
+            <span style="background:linear-gradient(135deg,#1db954,#4abe6e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Meets Artistry</span>
+          </h2>
+          <p class="text-gray-400 mt-5 leading-relaxed">At The Hair Professional's Salon &amp; Academy, we've built a sanctuary of style and learning in the heart of Raipur. Our certified team blends international techniques with a deep understanding of Indian hair.</p>
+        </div>
+
+        <div class="space-y-5">
+          <div class="flex gap-4">
+            <div class="w-10 h-10 rounded-xl flex-shrink-0 flex items-center justify-center text-lg" style="background:rgba(29,185,84,0.12);border:1px solid rgba(29,185,84,0.18);">&#127919;</div>
+            <div>
+              <h4 class="text-white font-semibold">Precision &amp; Expertise</h4>
+              <p class="text-gray-400 text-sm mt-1">Rigorous training &amp; continuous education to deliver flawless results every time.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-10 h-10 rounded-xl flex-shrink-0 flex items-center justify-center text-lg" style="background:rgba(29,185,84,0.12);border:1px solid rgba(29,185,84,0.18);">&#128142;</div>
+            <div>
+              <h4 class="text-white font-semibold">Premium Products Only</h4>
+              <p class="text-gray-400 text-sm mt-1">Internationally certified salon-grade products &mdash; L'Oreal, Wella, Schwarzkopf, Olaplex.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-10 h-10 rounded-xl flex-shrink-0 flex items-center justify-center text-lg" style="background:rgba(29,185,84,0.12);border:1px solid rgba(29,185,84,0.18);">&#127775;</div>
+            <div>
+              <h4 class="text-white font-semibold">Personalized Consultation</h4>
+              <p class="text-gray-400 text-sm mt-1">Free pre-service consultation to understand your goals and hair type.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <div>
+            <div class="flex justify-between text-sm mb-1.5"><span class="text-gray-300">Hair Coloring</span><span class="text-green-400">95%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95%"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm mb-1.5"><span class="text-gray-300">Styling &amp; Cuts</span><span class="text-green-400">98%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="98%"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm mb-1.5"><span class="text-gray-300">Treatments</span><span class="text-green-400">92%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     ACADEMY
+====================================================== -->
+<section id="academy" class="py-24" style="background:#0d0d0d;">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <div class="section-badge mb-4">Professional Academy</div>
+      <h2 class="font-serif font-light mt-4 text-white" style="font-size:clamp(2rem,4vw,3.2rem);">
+        Launch Your Beauty
+        <span style="background:linear-gradient(135deg,#e0aa45,#f4c842);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"> Career</span>
+      </h2>
+      <p class="text-gray-400 mt-4 max-w-xl mx-auto">Professional certification courses designed by industry veterans. Learn, practice, and graduate ready for the real world.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 mb-14">
+      <!-- Basic -->
+      <div class="glass rounded-2xl p-8 reveal hover:-translate-y-2 transition-transform duration-300" style="border:1px solid rgba(255,255,255,0.06);">
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl mb-5" style="background:rgba(29,185,84,0.12);border:1px solid rgba(29,185,84,0.2);">&#9988;&#65039;</div>
+        <div class="section-badge text-xs mb-3">3 Months</div>
+        <h3 class="text-white font-display font-semibold text-xl mt-3">Basic Hairdressing</h3>
+        <p class="text-gray-400 text-sm mt-3 leading-relaxed">Master fundamentals &mdash; cuts, blow-dry, styling &amp; client communication.</p>
+        <div class="divider my-5"></div>
+        <ul class="space-y-2 text-sm text-gray-400">
+          <li class="flex gap-2"><span class="text-green-400">&#10003;</span>Hair anatomy &amp; science</li>
+          <li class="flex gap-2"><span class="text-green-400">&#10003;</span>Scissor &amp; razor techniques</li>
+          <li class="flex gap-2"><span class="text-green-400">&#10003;</span>Blow-dry &amp; curling</li>
+          <li class="flex gap-2"><span class="text-green-400">&#10003;</span>Certificate on completion</li>
+        </ul>
+        <div class="mt-6 flex items-center justify-between">
+          <div><div class="text-2xl font-bold text-white">&#8377;8,999</div><div class="text-gray-500 text-xs">Full course</div></div>
+          <a href="#contact" class="btn-outline text-sm" style="padding:10px 22px;">Enroll</a>
+        </div>
+      </div>
+
+      <!-- Advanced (Popular) -->
+      <div class="relative rounded-2xl p-8 reveal" style="background:linear-gradient(135deg,#081e0e,#0d2010);border:1px solid rgba(29,185,84,0.38);transition-delay:0.1s;">
+        <div class="absolute top-0 right-0 px-4 py-2 rounded-bl-xl rounded-tr-2xl text-xs font-bold" style="background:linear-gradient(135deg,#1db954,#0d4d29);">POPULAR</div>
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl mb-5" style="background:rgba(29,185,84,0.18);border:1px solid rgba(29,185,84,0.35);">&#127912;</div>
+        <div class="section-badge text-xs mb-3">6 Months</div>
+        <h3 class="text-white font-display font-semibold text-xl mt-3">Advanced Color &amp; Style</h3>
+        <p class="text-gray-400 text-sm mt-3 leading-relaxed">Balayage, highlights, creative color, editorial styling &amp; business skills.</p>
+        <div class="divider my-5"></div>
+        <ul class="space-y-2 text-sm text-gray-400">
+          <li class="flex gap-2"><span class="text-green-400">&#10003;</span>Balayage &amp; ombre mastery</li>
+          <li class="flex gap-2"><span class="text-green-400">&#10003;</span>Color correction techniques</li>
+          <li class="flex gap-2"><span class="text-green-400">&#10003;</span>Editorial &amp; bridal styling</li>
+          <li class="flex gap-2"><span class="text-green-400">&#10003;</span>Salon business management</li>
+          <li class="flex gap-2"><span class="text-green-400">&#10003;</span>Internship opportunity</li>
+        </ul>
+        <div class="mt-6 flex items-center justify-between">
+          <div><div class="text-2xl font-bold text-white">&#8377;18,999</div><div class="text-gray-500 text-xs">Full course</div></div>
+          <a href="#contact" class="btn-primary text-sm" style="padding:10px 22px;">Enroll Now</a>
+        </div>
+      </div>
+
+      <!-- Master Diploma -->
+      <div class="glass rounded-2xl p-8 reveal hover:-translate-y-2 transition-transform duration-300" style="border:1px solid rgba(255,255,255,0.06);transition-delay:0.2s;">
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl mb-5" style="background:rgba(224,170,69,0.12);border:1px solid rgba(224,170,69,0.22);">&#127942;</div>
+        <div class="inline-flex px-3 py-1.5 rounded-full text-xs font-semibold mb-3" style="background:rgba(224,170,69,0.1);border:1px solid rgba(224,170,69,0.22);color:#e0aa45;">12 Months</div>
+        <h3 class="text-white font-display font-semibold text-xl mt-3">Master Stylist Diploma</h3>
+        <p class="text-gray-400 text-sm mt-3 leading-relaxed">Comprehensive diploma &mdash; from basics to business ownership. Full career transformation.</p>
+        <div class="divider my-5"></div>
+        <ul class="space-y-2 text-sm text-gray-400">
+          <li class="flex gap-2"><span style="color:#e0aa45;">&#10003;</span>All previous modules</li>
+          <li class="flex gap-2"><span style="color:#e0aa45;">&#10003;</span>Microblading &amp; extensions</li>
+          <li class="flex gap-2"><span style="color:#e0aa45;">&#10003;</span>Salon setup &amp; management</li>
+          <li class="flex gap-2"><span style="color:#e0aa45;">&#10003;</span>Job placement assistance</li>
+        </ul>
+        <div class="mt-6 flex items-center justify-between">
+          <div><div class="text-2xl font-bold text-white">&#8377;35,999</div><div class="text-gray-500 text-xs">Full course</div></div>
+          <a href="#contact" class="btn-outline text-sm" style="padding:10px 22px;border-color:rgba(224,170,69,0.45);color:#e0aa45;">Enroll</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Academy Benefits -->
+    <div class="glass-green rounded-2xl p-10 reveal">
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div><div class="text-3xl mb-2">&#127891;</div><div class="text-white font-semibold">Certified</div><div class="text-gray-400 text-sm mt-1">Nationally recognized</div></div>
+        <div><div class="text-3xl mb-2">&#128105;&#8205;&#127979;</div><div class="text-white font-semibold">Expert Mentors</div><div class="text-gray-400 text-sm mt-1">Learn from professionals</div></div>
+        <div><div class="text-3xl mb-2">&#128295;</div><div class="text-white font-semibold">Hands-On</div><div class="text-gray-400 text-sm mt-1">Live model sessions weekly</div></div>
+        <div><div class="text-3xl mb-2">&#128188;</div><div class="text-white font-semibold">Job Support</div><div class="text-gray-400 text-sm mt-1">Placement assistance</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider max-w-7xl mx-auto px-6"></div>
+
+<!-- ======================================================
+     GALLERY
+====================================================== -->
+<section id="gallery" class="py-24" style="background:#0d0d0d;">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <div class="section-badge mb-4">Our Work</div>
+      <h2 class="font-serif font-light mt-4 text-white" style="font-size:clamp(2rem,4vw,3.2rem);">
+        Transformations &amp;
+        <span style="background:linear-gradient(135deg,#1db954,#4abe6e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"> Results</span>
+      </h2>
+      <p class="text-gray-400 mt-4">Every client tells a story. Here are some of our favorites.</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <div class="gallery-item col-span-2 row-span-2 reveal" style="height:300px;">
+        <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(135deg,#0a2e14,#1a5e30);border-radius:16px;">
+          <div class="text-6xl mb-3">&#128136;&#8205;&#9792;&#65039;</div>
+          <div class="text-white font-semibold">Balayage Masterpiece</div>
+          <div class="text-gray-400 text-xs mt-1">Color Transformation</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal" style="height:142px;transition-delay:0.08s;">
+        <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(135deg,#2a1a5e,#4a3a8e);border-radius:16px;">
+          <div class="text-4xl">&#9988;&#65039;</div><div class="text-white text-sm font-medium mt-2">Precision Cut</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal" style="height:142px;transition-delay:0.12s;">
+        <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(135deg,#5e1a2a,#8e3a4a);border-radius:16px;">
+          <div class="text-4xl">&#128120;</div><div class="text-white text-sm font-medium mt-2">Bridal Look</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal" style="height:142px;transition-delay:0.16s;">
+        <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(135deg,#1a3a5e,#2a5e8e);border-radius:16px;">
+          <div class="text-4xl">&#127752;</div><div class="text-white text-sm font-medium mt-2">Creative Color</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal" style="height:142px;transition-delay:0.20s;">
+        <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(135deg,#3a5e1a,#5e8e2a);border-radius:16px;">
+          <div class="text-4xl">&#128134;</div><div class="text-white text-sm font-medium mt-2">Hair Spa</div>
+        </div>
+      </div>
+      <div class="gallery-item col-span-2 reveal" style="height:142px;transition-delay:0.24s;">
+        <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(135deg,#5e3a1a,#8e6a2a);border-radius:16px;">
+          <div class="text-5xl mb-1">&#127891;</div><div class="text-white font-medium">Academy Batch 2024</div>
+          <div class="text-gray-300 text-xs mt-1">Graduate Showcase</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     TEAM
+====================================================== -->
+<section id="team" class="py-24" style="background:linear-gradient(to bottom,#0d0d0d,#0a1a0e,#0d0d0d);">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <div class="section-badge mb-4">Our Team</div>
+      <h2 class="font-serif font-light mt-4 text-white" style="font-size:clamp(2rem,4vw,3.2rem);">
+        Meet the
+        <span style="background:linear-gradient(135deg,#1db954,#4abe6e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"> Artists</span>
+      </h2>
+      <p class="text-gray-400 mt-4 max-w-xl mx-auto">Our passionate team of certified stylists brings years of expertise and creativity to every appointment.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="team-card glass reveal">
+        <div class="h-48 flex items-center justify-center" style="background:linear-gradient(135deg,#0a2e14,#1a5e30);">
+          <div class="w-24 h-24 rounded-full flex items-center justify-center text-5xl" style="background:rgba(29,185,84,0.12);border:2px solid rgba(29,185,84,0.28);">&#128105;</div>
+        </div>
+        <div class="p-6 text-center">
+          <h4 class="text-white font-display font-semibold">Priya Sharma</h4>
+          <p class="text-green-400 text-xs font-medium mt-1 tracking-wider uppercase">Senior Stylist &amp; Colorist</p>
+          <p class="text-gray-400 text-sm mt-3">8+ yrs in balayage, color correction &amp; editorial styling.</p>
+          <div class="star text-xs mt-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+      </div>
+
+      <div class="team-card glass reveal" style="transition-delay:0.1s;">
+        <div class="h-48 flex items-center justify-center" style="background:linear-gradient(135deg,#2a1a5e,#4a3a8e);">
+          <div class="w-24 h-24 rounded-full flex items-center justify-center text-5xl" style="background:rgba(100,80,200,0.12);border:2px solid rgba(100,80,200,0.28);">&#128104;</div>
+        </div>
+        <div class="p-6 text-center">
+          <h4 class="text-white font-display font-semibold">Rahul Verma</h4>
+          <p class="text-green-400 text-xs font-medium mt-1 tracking-wider uppercase">Master Stylist &amp; Trainer</p>
+          <p class="text-gray-400 text-sm mt-3">Academy head trainer, men's grooming &amp; modern cuts expert.</p>
+          <div class="star text-xs mt-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+      </div>
+
+      <div class="team-card glass reveal" style="transition-delay:0.2s;">
+        <div class="h-48 flex items-center justify-center" style="background:linear-gradient(135deg,#5e1a2a,#8e3a4a);">
+          <div class="w-24 h-24 rounded-full flex items-center justify-center text-5xl" style="background:rgba(200,80,100,0.12);border:2px solid rgba(200,80,100,0.28);">&#128105;</div>
+        </div>
+        <div class="p-6 text-center">
+          <h4 class="text-white font-display font-semibold">Anjali Patel</h4>
+          <p class="text-green-400 text-xs font-medium mt-1 tracking-wider uppercase">Bridal Specialist</p>
+          <p class="text-gray-400 text-sm mt-3">Renowned bridal artist creating timeless looks for hundreds of brides.</p>
+          <div class="star text-xs mt-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+      </div>
+
+      <div class="team-card glass reveal" style="transition-delay:0.3s;">
+        <div class="h-48 flex items-center justify-center" style="background:linear-gradient(135deg,#1a3a5e,#2a5e8e);">
+          <div class="w-24 h-24 rounded-full flex items-center justify-center text-5xl" style="background:rgba(80,150,200,0.12);border:2px solid rgba(80,150,200,0.28);">&#128104;</div>
+        </div>
+        <div class="p-6 text-center">
+          <h4 class="text-white font-display font-semibold">Vikram Singh</h4>
+          <p class="text-green-400 text-xs font-medium mt-1 tracking-wider uppercase">Color Technician</p>
+          <p class="text-gray-400 text-sm mt-3">International color trends &amp; advanced techniques for all hair types.</p>
+          <div class="star text-xs mt-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider max-w-7xl mx-auto px-6"></div>
+
+<!-- ======================================================
+     TESTIMONIALS
+====================================================== -->
+<section id="testimonials" class="py-24" style="background:#0d0d0d;">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <div class="section-badge mb-4">Client Reviews</div>
+      <h2 class="font-serif font-light mt-4 text-white" style="font-size:clamp(2rem,4vw,3.2rem);">
+        What Our
+        <span style="background:linear-gradient(135deg,#e0aa45,#f4c842);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"> Clients Say</span>
+      </h2>
+      <div class="flex items-center justify-center gap-3 mt-5">
+        <span class="star text-2xl">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span class="text-white font-bold text-xl">4.9</span>
+        <span class="text-gray-400">&middot; 46 Google Reviews</span>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="testimonial-card glass reveal">
+        <div class="star mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-gray-300 leading-relaxed text-sm italic">"Absolutely blown away by my balayage! Priya understood exactly what I wanted and delivered results better than the reference photos. The salon ambiance is stunning too &mdash; very premium feel!"</p>
+        <div class="flex items-center gap-3 mt-6 pt-5 border-t border-white/10">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-bold" style="background:linear-gradient(135deg,#1db954,#0d4d29);">S</div>
+          <div><div class="text-white font-medium text-sm">Sneha Agrawal</div><div class="text-gray-500 text-xs">Google Review &middot; 2 weeks ago</div></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass reveal" style="transition-delay:0.1s;">
+        <div class="star mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-gray-300 leading-relaxed text-sm italic">"Enrolled in the Advanced Color course and it completely changed my career. Rahul sir is an exceptional teacher &mdash; patient and knowledgeable. Got placed within 2 months of graduating!"</p>
+        <div class="flex items-center gap-3 mt-6 pt-5 border-t border-white/10">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-bold" style="background:linear-gradient(135deg,#e0aa45,#c48c25);">M</div>
+          <div><div class="text-white font-medium text-sm">Mohan Sahu</div><div class="text-gray-500 text-xs">Google Review &middot; 1 month ago</div></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass reveal" style="transition-delay:0.2s;">
+        <div class="star mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-gray-300 leading-relaxed text-sm italic">"Had my bridal hair done by Anjali ma'am. She is truly an artist! Every guest complimented my look. The team is so warm and professional. Best salon in Raipur without question."</p>
+        <div class="flex items-center gap-3 mt-6 pt-5 border-t border-white/10">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-bold" style="background:linear-gradient(135deg,#8e3a4a,#5e1a2a);">P</div>
+          <div><div class="text-white font-medium text-sm">Pooja Mishra</div><div class="text-gray-500 text-xs">Google Review &middot; 3 weeks ago</div></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass reveal" style="transition-delay:0.3s;">
+        <div class="star mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-gray-300 leading-relaxed text-sm italic">"Keratin treatment here is the best I've had in Raipur. My hair transformed completely &mdash; smooth, shiny and manageable. Results lasted 5 months! Will definitely be back."</p>
+        <div class="flex items-center gap-3 mt-6 pt-5 border-t border-white/10">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-bold" style="background:linear-gradient(135deg,#2a5e8e,#1a3a5e);">R</div>
+          <div><div class="text-white font-medium text-sm">Ritu Sharma</div><div class="text-gray-500 text-xs">Google Review &middot; 5 weeks ago</div></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass reveal" style="transition-delay:0.4s;">
+        <div class="star mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-gray-300 leading-relaxed text-sm italic">"Amazing experience from start to finish. The consultation was thorough and the cut was perfect. Clean, hygienic, and the staff is incredibly friendly. My go-to salon now!"</p>
+        <div class="flex items-center gap-3 mt-6 pt-5 border-t border-white/10">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-bold" style="background:linear-gradient(135deg,#3a8e5e,#1a5e3a);">A</div>
+          <div><div class="text-white font-medium text-sm">Amit Dubey</div><div class="text-gray-500 text-xs">Google Review &middot; 1 week ago</div></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass reveal" style="transition-delay:0.5s;">
+        <div class="star mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-gray-300 leading-relaxed text-sm italic">"I was nervous about going purple but Vikram sir gave me an amazing consultation and the result is STUNNING. The color is vibrant and my hair is healthier than ever!"</p>
+        <div class="flex items-center gap-3 mt-6 pt-5 border-t border-white/10">
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-bold" style="background:linear-gradient(135deg,#6a2a8e,#3a1a5e);">K</div>
+          <div><div class="text-white font-medium text-sm">Kavita Pandey</div><div class="text-gray-500 text-xs">Google Review &middot; 3 days ago</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     FAQ
+====================================================== -->
+<section id="faq" class="py-24" style="background:linear-gradient(to bottom,#0d0d0d,#0a1a0e,#0d0d0d);">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <div class="section-badge mb-4">FAQ</div>
+      <h2 class="font-serif font-light mt-4 text-white" style="font-size:clamp(2rem,4vw,3rem);">
+        Frequently Asked
+        <span style="background:linear-gradient(135deg,#1db954,#4abe6e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"> Questions</span>
+      </h2>
+    </div>
+
+    <div class="space-y-1 reveal">
+      <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+        <div class="flex justify-between items-center gap-4">
+          <span class="text-white font-medium">Do I need to book an appointment in advance?</span>
+          <span class="faq-icon text-green-400 text-2xl font-light flex-shrink-0">+</span>
+        </div>
+        <div class="faq-answer text-gray-400 text-sm leading-relaxed mt-2">
+          Yes, we recommend booking 24&ndash;48 hours in advance, especially for color services, bridal packages, or treatments. Walk-ins welcome for cuts based on availability. Book via phone, WhatsApp, or our form below.
+        </div>
+      </div>
+
+      <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+        <div class="flex justify-between items-center gap-4">
+          <span class="text-white font-medium">What products do you use?</span>
+          <span class="faq-icon text-green-400 text-2xl font-light flex-shrink-0">+</span>
+        </div>
+        <div class="faq-answer text-gray-400 text-sm leading-relaxed mt-2">
+          We exclusively use professional-grade brands including L'Oreal Professional, Wella, Schwarzkopf, Kerastase, and Olaplex &mdash; all gentle on hair with long-lasting results.
+        </div>
+      </div>
+
+      <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+        <div class="flex justify-between items-center gap-4">
+          <span class="text-white font-medium">How long does the Academy course take?</span>
+          <span class="faq-icon text-green-400 text-2xl font-light flex-shrink-0">+</span>
+        </div>
+        <div class="faq-answer text-gray-400 text-sm leading-relaxed mt-2">
+          We offer 3-month (Basic), 6-month (Advanced Color), and 12-month (Master Diploma) programs. Weekend and weekday batches available for working professionals.
+        </div>
+      </div>
+
+      <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+        <div class="flex justify-between items-center gap-4">
+          <span class="text-white font-medium">Is the Academy certification recognized?</span>
+          <span class="faq-icon text-green-400 text-2xl font-light flex-shrink-0">+</span>
+        </div>
+        <div class="faq-answer text-gray-400 text-sm leading-relaxed mt-2">
+          Yes, our certificates are nationally recognized and aligned with NSDC standards. Many graduates now work in top salons across India.
+        </div>
+      </div>
+
+      <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+        <div class="flex justify-between items-center gap-4">
+          <span class="text-white font-medium">Do you offer home service / bridal packages?</span>
+          <span class="faq-icon text-green-400 text-2xl font-light flex-shrink-0">+</span>
+        </div>
+        <div class="faq-answer text-gray-400 text-sm leading-relaxed mt-2">
+          Yes! Premium at-home bridal packages available. Contact us at least 2 weeks in advance to schedule a trial session and discuss your complete bridal look.
+        </div>
+      </div>
+
+      <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+        <div class="flex justify-between items-center gap-4">
+          <span class="text-white font-medium">What are your salon timings?</span>
+          <span class="faq-icon text-green-400 text-2xl font-light flex-shrink-0">+</span>
+        </div>
+        <div class="faq-answer text-gray-400 text-sm leading-relaxed mt-2">
+          Mon&ndash;Sat: 10:00 AM &ndash; 8:00 PM. Sunday: 11:00 AM &ndash; 6:00 PM. Call ahead on public holidays.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     BOOKING FORM
+====================================================== -->
+<section id="booking" class="py-24" style="background:#0d0d0d;">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="reveal">
+        <div class="section-badge mb-4">Book Now</div>
+        <h2 class="font-serif font-light mt-4 text-white" style="font-size:clamp(1.8rem,3.5vw,3rem);">
+          Reserve Your
+          <span style="background:linear-gradient(135deg,#1db954,#4abe6e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"> Appointment</span>
+        </h2>
+        <p class="text-gray-400 mt-4 leading-relaxed">Fill out the form and our team will confirm your slot within 2 hours. For urgent bookings, call directly.</p>
+
+        <div class="space-y-6 mt-10">
+          <div class="flex gap-4 items-start">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl flex-shrink-0" style="background:rgba(29,185,84,0.1);border:1px solid rgba(29,185,84,0.18);">&#128205;</div>
+            <div>
+              <div class="text-white font-medium text-sm">Location</div>
+              <div class="text-gray-400 text-sm mt-1">1st Floor, CSEB Road, Great Eastern Rd,<br/>near Anupam Garden, Raipur, CG 492001</div>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl flex-shrink-0" style="background:rgba(29,185,84,0.1);border:1px solid rgba(29,185,84,0.18);">&#128222;</div>
+            <div>
+              <div class="text-white font-medium text-sm">Phone / WhatsApp</div>
+              <a href="tel:09202344992" class="text-green-400 text-sm mt-1 hover:text-green-300 transition-colors block">092023 44992</a>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl flex-shrink-0" style="background:rgba(29,185,84,0.1);border:1px solid rgba(29,185,84,0.18);">&#9200;</div>
+            <div>
+              <div class="text-white font-medium text-sm">Hours</div>
+              <div class="text-gray-400 text-sm mt-1">Mon&ndash;Sat: 10 AM &ndash; 8 PM<br/>Sunday: 11 AM &ndash; 6 PM</div>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl flex-shrink-0" style="background:rgba(29,185,84,0.1);border:1px solid rgba(29,185,84,0.18);">&#11088;</div>
+            <div>
+              <div class="text-white font-medium text-sm">Google Rating</div>
+              <div class="flex items-center gap-2 mt-1">
+                <span class="star text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="text-green-400 font-bold">4.9</span>
+                <span class="text-gray-400 text-xs">(46 reviews)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass rounded-3xl p-8 reveal">
+        <form id="booking-form" onsubmit="handleBooking(event)">
+          <div class="grid sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-sm text-gray-400 mb-2">Full Name *</label>
+              <input id="client-name" type="text" class="form-input" placeholder="Your name" required />
+            </div>
+            <div>
+              <label class="block text-sm text-gray-400 mb-2">Phone Number *</label>
+              <input id="client-phone" type="tel" class="form-input" placeholder="+91 XXXXXXXXXX" required />
+            </div>
+          </div>
+          <div class="mb-4">
+            <label class="block text-sm text-gray-400 mb-2">Service *</label>
+            <select id="service-select" class="form-input" required>
+              <option value="">Select a service</option>
+              <optgroup label="Salon Services">
+                <option>Hair Cutting &amp; Styling</option>
+                <option>Coloring &amp; Balayage</option>
+                <option>Keratin Treatment</option>
+                <option>Bridal Styling Package</option>
+                <option>Hair Spa &amp; Treatment</option>
+                <option>Nail Art</option>
+                <option>Skin Care &amp; Facial</option>
+                <option>Beard Styling</option>
+                <option>Hair Extensions</option>
+              </optgroup>
+              <optgroup label="Academy Courses">
+                <option>Basic Hairdressing (3 Months)</option>
+                <option>Advanced Color &amp; Style (6 Months)</option>
+                <option>Master Stylist Diploma (12 Months)</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-sm text-gray-400 mb-2">Preferred Date *</label>
+              <input id="booking-date" type="date" class="form-input" required />
+            </div>
+            <div>
+              <label class="block text-sm text-gray-400 mb-2">Preferred Time *</label>
+              <select id="booking-time" class="form-input" required>
+                <option value="">Select time</option>
+                <option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+                <option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option>
+                <option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option><option>7:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="mb-6">
+            <label class="block text-sm text-gray-400 mb-2">Special Requests</label>
+            <textarea id="special-requests" class="form-input" rows="3" placeholder="Any specific requirements or notes..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary w-full justify-center text-base" style="padding:16px;">
+            &#128197; Confirm Appointment
+          </button>
+          <p class="text-gray-500 text-xs text-center mt-3">We'll confirm via WhatsApp / Call within 2 hours</p>
+        </form>
+
+        <div id="booking-success" class="hidden text-center py-8">
+          <div class="text-5xl mb-4">&#127881;</div>
+          <h3 class="text-white font-display font-bold text-xl">Booking Request Sent!</h3>
+          <p class="text-gray-400 text-sm mt-2">Our team will confirm your appointment via WhatsApp shortly.</p>
+          <a href="https://wa.me/919202344992" target="_blank" class="btn-primary mt-6 inline-flex">&#128172; Open WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     CONTACT & MAP
+====================================================== -->
+<section id="contact" class="py-24" style="background:linear-gradient(to bottom,#0d0d0d,#080d09);">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <div class="section-badge mb-4">Find Us</div>
+      <h2 class="font-serif font-light mt-4 text-white" style="font-size:clamp(2rem,4vw,3rem);">
+        Visit Our
+        <span style="background:linear-gradient(135deg,#1db954,#4abe6e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"> Salon</span>
+      </h2>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-8">
+      <div class="space-y-4 reveal">
+        <div class="glass rounded-2xl p-6">
+          <div class="text-2xl mb-3">&#128205;</div>
+          <h4 class="text-white font-semibold mb-2">Our Location</h4>
+          <p class="text-gray-400 text-sm leading-relaxed">1st Floor, CSEB Road, Great Eastern Rd, near Anupam Garden, Raipur, Chhattisgarh 492001</p>
+          <a href="https://maps.google.com/?q=CSEB+Road+Great+Eastern+Rd+Raipur+Chhattisgarh+492001" target="_blank" class="inline-flex items-center gap-1 text-green-400 text-sm mt-3 hover:text-green-300 transition-colors">Open in Maps &#8594;</a>
+        </div>
+
+        <div class="glass rounded-2xl p-6">
+          <div class="text-2xl mb-3">&#128222;</div>
+          <h4 class="text-white font-semibold mb-2">Contact Us</h4>
+          <a href="tel:09202344992" class="block text-green-400 hover:text-green-300 transition-colors">092023 44992</a>
+          <a href="https://wa.me/919202344992" target="_blank" class="inline-flex items-center gap-2 mt-3 px-4 py-2.5 rounded-full text-sm font-medium text-white transition-all duration-300 whatsapp-btn">
+            &#128172; WhatsApp Us
+          </a>
+        </div>
+
+        <div class="glass rounded-2xl p-6">
+          <div class="text-2xl mb-3">&#9200;</div>
+          <h4 class="text-white font-semibold mb-2">Working Hours</h4>
+          <div class="space-y-2 text-sm">
+            <div class="flex justify-between text-gray-400"><span>Mon &ndash; Fri</span><span class="text-white">10 AM &ndash; 8 PM</span></div>
+            <div class="flex justify-between text-gray-400"><span>Saturday</span><span class="text-white">10 AM &ndash; 8 PM</span></div>
+            <div class="flex justify-between text-gray-400"><span>Sunday</span><span class="text-white">11 AM &ndash; 6 PM</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2 reveal">
+        <div class="map-container" style="height:100%;min-height:380px;">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3718.9!2d81.6296!3d21.2514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28ddb3afd8a19f%3A0x0!2sGreat+Eastern+Rd%2C+near+Anupam+Garden%2C+Raipur%2C+Chhattisgarh+492001!5e0!3m2!1sen!2sin!4v1689000000000!5m2!1sen!2sin"
+            width="100%" height="100%"
+            style="border:0;min-height:380px;border-radius:20px;"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="THE HAIR PROFESSIONAL'S SALON location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     FOOTER
+====================================================== -->
+<footer style="background:#060909;border-top:1px solid rgba(29,185,84,0.1);">
+  <div class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-4 gap-10">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl" style="background:linear-gradient(135deg,#1db954,#0d4d29);">&#9988;</div>
+          <div>
+            <div class="font-display font-bold text-white tracking-wide">THE HAIR PROFESSIONAL'S</div>
+            <div class="font-display font-light text-xs tracking-widest" style="color:#1db954;">SALON &amp; ACADEMY</div>
+          </div>
+        </div>
+        <p class="text-gray-500 text-sm leading-relaxed max-w-sm">Raipur's premier destination for premium hair care and professional beauty education. Where passion meets precision, every visit.</p>
+        <div class="flex gap-3 mt-6">
+          <a href="#" class="w-10 h-10 rounded-xl glass flex items-center justify-center text-lg hover:text-green-400 transition-colors" aria-label="Instagram">&#128248;</a>
+          <a href="#" class="w-10 h-10 rounded-xl glass flex items-center justify-center text-lg hover:text-green-400 transition-colors" aria-label="Facebook">&#128101;</a>
+          <a href="https://wa.me/919202344992" target="_blank" class="w-10 h-10 rounded-xl glass flex items-center justify-center text-lg hover:text-green-400 transition-colors" aria-label="WhatsApp">&#128172;</a>
+          <a href="tel:09202344992" class="w-10 h-10 rounded-xl glass flex items-center justify-center text-lg hover:text-green-400 transition-colors" aria-label="Call">&#128222;</a>
+        </div>
+      </div>
+
+      <div>
+        <h5 class="text-white font-semibold mb-5 text-sm tracking-wide">Quick Links</h5>
+        <ul class="space-y-3">
+          <li><a href="#services"     class="text-gray-500 hover:text-green-400 text-sm transition-colors">Services</a></li>
+          <li><a href="#academy"      class="text-gray-500 hover:text-green-400 text-sm transition-colors">Academy</a></li>
+          <li><a href="#gallery"      class="text-gray-500 hover:text-green-400 text-sm transition-colors">Gallery</a></li>
+          <li><a href="#team"         class="text-gray-500 hover:text-green-400 text-sm transition-colors">Our Team</a></li>
+          <li><a href="#testimonials" class="text-gray-500 hover:text-green-400 text-sm transition-colors">Reviews</a></li>
+          <li><a href="#booking"      class="text-gray-500 hover:text-green-400 text-sm transition-colors">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="text-white font-semibold mb-5 text-sm tracking-wide">Services</h5>
+        <ul class="space-y-3 text-gray-500 text-sm">
+          <li>Hair Cutting</li>
+          <li>Coloring &amp; Balayage</li>
+          <li>Keratin Treatment</li>
+          <li>Bridal Styling</li>
+          <li>Hair Spa</li>
+          <li>Academy Courses</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="divider mt-12 mb-8"></div>
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-gray-600 text-xs">&copy; 2024 The Hair Professional's Salon &amp; Academy, Raipur. All rights reserved.</p>
+      <p class="text-gray-600 text-xs">Crafted with &#10084;&#65039; for premium beauty experiences</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ======================================================
+     FLOATING CTA
+====================================================== -->
+<div class="floating-cta">
+  <div class="relative">
+    <div class="pulse-ring absolute inset-0 rounded-full"></div>
+    <a href="https://wa.me/919202344992?text=Hi!%20I'd%20like%20to%20book%20an%20appointment%20at%20The%20Hair%20Professional%27s%20Salon." target="_blank"
+       class="relative w-14 h-14 rounded-full flex items-center justify-center text-2xl text-white shadow-2xl transition-all duration-300 whatsapp-btn" aria-label="WhatsApp">
+      &#128172;
+    </a>
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast" class="glass-green text-white" style="position:fixed;top:88px;right:24px;z-index:9999;border-radius:14px;padding:14px 20px;font-size:0.85rem;font-weight:500;transform:translateX(calc(100% + 28px));transition:transform 0.4s cubic-bezier(0.175,0.885,0.32,1.275);max-width:300px;">
+  <div id="toast-msg">&#10003; Booking request received!</div>
+</div>
+
+<!-- ======================================================
+     SCRIPTS
+====================================================== -->
+<script>
+  // Navbar scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Mobile menu
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const menuBars = document.querySelectorAll('.menu-bar');
+  let menuOpen = false;
+
+  menuToggle.addEventListener('click', () => {
+    menuOpen = !menuOpen;
+    mobileMenu.classList.toggle('open', menuOpen);
+    menuBars[0].style.transform = menuOpen ? 'translateY(8px) rotate(45deg)' : '';
+    menuBars[1].style.opacity  = menuOpen ? '0' : '';
+    menuBars[2].style.transform = menuOpen ? 'translateY(-8px) rotate(-45deg)' : '';
+    menuBars[2].style.width    = menuOpen ? '24px' : '';
+  });
+
+  function closeMobileMenu() {
+    menuOpen = false;
+    mobileMenu.classList.remove('open');
+    menuBars.forEach(b => { b.style.transform = ''; b.style.opacity = ''; b.style.width = ''; });
+  }
+
+  // Scroll reveal + stat counters + skill bars
+  const revealEls = document.querySelectorAll('.reveal, .reveal-left');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('visible');
+      e.target.querySelectorAll('.skill-fill').forEach(f => {
+        setTimeout(() => { f.style.width = f.dataset.width; }, 250);
+      });
+      e.target.querySelectorAll('[data-target]').forEach(s => animateStat(s));
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+
+  function animateStat(el) {
+    if (el._animated) return;
+    el._animated = true;
+    const target = parseInt(el.dataset.target);
+    let current = 0;
+    const step = target / (2000 / 16);
+    const timer = setInterval(() => {
+      current = Math.min(current + step, target);
+      const val = Math.floor(current);
+      el.textContent = val.toLocaleString() + (current >= target ? (target >= 100 ? '+' : '') : '');
+      if (current >= target) clearInterval(timer);
+    }, 16);
+  }
+
+  // FAQ
+  function toggleFaq(el) {
+    const ans = el.querySelector('.faq-answer');
+    const ico = el.querySelector('.faq-icon');
+    const wasOpen = ans.classList.contains('open');
+    document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+    document.querySelectorAll('.faq-icon').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) { ans.classList.add('open'); ico.classList.add('open'); }
+  }
+
+  // Booking
+  function handleBooking(e) {
+    e.preventDefault();
+    const n = document.getElementById('client-name').value;
+    const p = document.getElementById('client-phone').value;
+    const s = document.getElementById('service-select').value;
+    const d = document.getElementById('booking-date').value;
+    const t = document.getElementById('booking-time').value;
+    const r = document.getElementById('special-requests').value;
+
+    document.getElementById('booking-form').classList.add('hidden');
+    document.getElementById('booking-success').classList.remove('hidden');
+
+    showToast('Booking request received! We\'ll confirm shortly.');
+
+    const msg = encodeURIComponent(
+      `Hi! I'd like to book an appointment.\n\nName: ${n}\nPhone: ${p}\nService: ${s}\nDate: ${d}\nTime: ${t}\nNotes: ${r || 'None'}`
+    );
+    setTimeout(() => window.open(`https://wa.me/919202344992?text=${msg}`, '_blank'), 1200);
+  }
+
+  // Toast
+  function showToast(msg) {
+    const toast = document.getElementById('toast');
+    document.getElementById('toast-msg').textContent = msg;
+    toast.style.transform = 'translateX(0)';
+    setTimeout(() => { toast.style.transform = 'translateX(calc(100% + 28px))'; }, 4200);
+  }
+
+  // Set min date
+  const dateInput = document.getElementById('booking-date');
+  if (dateInput) {
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    dateInput.min = tomorrow.toISOString().split('T')[0];
+  }
+</script>
+</body>
+</html>
